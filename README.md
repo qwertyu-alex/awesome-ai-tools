@@ -68,6 +68,7 @@ AI that streamlines routine tasks, workflows, and personal organization.
 | [**Microsoft 365 Copilot**](https://www.microsoft.com/en-us/microsoft-365/copilot) | AI help across Word, Excel, PowerPoint, Outlook |
 | [**Superhuman AI**](https://superhuman.com) | Email triage and instant replies |
 | [**AI Flow Chat**](https://aiflowchat.com/) | No-code workflow tool for automating and chaining AI prompts
+| [**ReMynd**](https://remyndai.com/) | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. |
 
 ---
 
