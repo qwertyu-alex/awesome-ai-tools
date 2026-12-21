@@ -91,6 +91,7 @@ Tutors, course builders, and study helpers.
 | [**Khanmigo**](https://www.khanacademy.org/khan-labs) | AI tutor integrated into Khan Academy lessons |
 | [**Duolingo Max**](https://www.duolingo.com/duolingo-max) | AI conversation partner and grammar explanations |
 | [**Explainpaper**](https://www.explainpaper.com) | Simplifies academic papers paragraph by paragraph |
+| [**Lynote AI Study Agent**](https://github.com/lynote-ai/ai-study-agent) | Source-grounded tutor skill with table-driven action permissions and a scripted model-behavior benchmark; own-material generation requires API keys. |
 | [**OtterPilot for Class**](https://otter.ai/blog/introducing-otterpilot-for-education) | Live lecture transcription and keyword highlights |
 
 ---
